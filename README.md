@@ -1,9 +1,34 @@
-# React TypeScript Starter Pack
+# List of todos
 
-To use this template click `Use this template`
+This is a React-based application for viewing a list of user tasks, with search and sorting capabilities.
 
-### Available Scripts
+## Live Preview
 
-`Deploy` - available to deploy your application to gh-pages, to deploy the project, change the second line of code in package.json, specifically the homepage value, from "." to the repository name
+[DEMO LINK](https://boggeniys.github.io/react_list-of-todos/)
 
-`SCSS Preprocessor` - available to write your styles with modern style language
+## Technologies Used
+
+- React
+- TypeScript
+- SCSS
+- React Router
+
+## Getting Started
+
+### Clone the repository
+
+git clone https://github.com/boggeniys/react_list-of-todos.git
+
+### Install dependencies
+
+npm install
+
+### Run the project
+
+npm start
+
+## Features
+
+- View task details
+- Search for a task by title
+- Sorting tasks into completed, active, and all
